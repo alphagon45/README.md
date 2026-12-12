@@ -5,12 +5,20 @@
 
 ### Aspiring Software Developer | Java | Cloud & DevOps | AI & Emerging Technologies
 
-<a href="https://github.com/alphagon45">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://github.com/alphagon45/pep-cloud-devops">
-<img src="https://img.shields.io/badge/Projects-2ea44f?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<p align="center">
+  <a href="https://github.com/alphagon45">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/Nova_strike/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
+  <a href="http://www.skillrack.com/profile/493570/cfc92757b3ae94b4b82e06c5dea638f5ad505401">
+    <img src="https://img.shields.io/badge/SkillRack-2196F3?style=for-the-badge"/>
+  </a>
+  <a href="https://github.com/alphagon45/pep-cloud-devops">
+    <img src="https://img.shields.io/badge/Projects-2EA44F?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 </div>
 
@@ -23,39 +31,35 @@
 - Exploring Cloud Computing and DevOps.
 - Working on hands-on projects involving Docker and cloud technologies.
 - Interested in Artificial Intelligence, IoT and software development.
-- Focused on improving my programming and problem-solving skills.
+- Google Student Ambassador.
+- Google Summer of Code (GSoC) Contributor.
+- Focused on improving programming and problem-solving skills.
 
 ---
 
 ## Tech Stack
 
-<table>
+<table align="center">
 <tr>
-<td valign="top" width="33%">
+<td align="center" width="33%">
 
-**Programming Languages**
+### Programming
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=java,c,html,css,js" />
 
 </td>
-<td valign="top" width="33%">
+<td align="center" width="33%">
 
-**Cloud & DevOps**
+### Cloud & DevOps
 
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=docker,aws,terraform,git,github" />
 
 </td>
-<td valign="top" width="33%">
+<td align="center" width="33%">
 
-**Tools & Technologies**
+### Tools & Platforms
 
-<img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/IoT-008080?style=flat-square"/><br/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=arduino,vscode,linux" />
 
 </td>
 </tr>
@@ -63,13 +67,133 @@
 
 ---
 
+## Achievements & Recognition
+
+<table align="center">
+<tr>
+<td align="center" width="50%">
+
+**Google Student Ambassador**
+
+</td>
+<td align="center" width="50%">
+
+**Google Summer of Code Contributor**
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+**MSME Hackathon**
+
+Finalist
+
+</td>
+<td align="center" width="50%">
+
+**Adobe Hackathon**
+
+Qualified
+
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">
+
+**Smart India Hackathon (SIH)**
+
+Finalist
+
+</td>
+</tr>
+</table>
+
+---
+
+## Competitive Programming
+
+### LeetCode
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Nova_strike/">
+<img src="https://img.shields.io/badge/LeetCode-Nova__strike-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<br/><br/>
+
+<img src="https://leetcard.jacoblin.cool/Nova_strike?theme=dark&font=Karma&ext=activity" width="65%" alt="LeetCode Statistics"/>
+
+<br/>
+
+</div>
+
+### SkillRack
+
+<div align="center">
+
+<a href="http://www.skillrack.com/profile/493570/cfc92757b3ae94b4b82e06c5dea638f5ad505401">
+<img src="https://img.shields.io/badge/SKILLRACK-NITHEESH_D-2196F3?style=for-the-badge"/>
+</a>
+
+<br/><br/>
+
+<table align="center">
+<tr>
+<th colspan="2" align="center">Programming Summary</th>
+</tr>
+<tr>
+<td align="center">Rank</td>
+<td align="center">13,866</td>
+</tr>
+<tr>
+<td align="center">Programs Solved</td>
+<td align="center">1,317</td>
+</tr>
+<tr>
+<td align="center">Bronze Medals</td>
+<td align="center">365</td>
+</tr>
+<tr>
+<td align="center">Java</td>
+<td align="center">249</td>
+</tr>
+<tr>
+<td align="center">C</td>
+<td align="center">776</td>
+</tr>
+<tr>
+<td align="center">Python 3</td>
+<td align="center">209</td>
+</tr>
+<tr>
+<td align="center">CPP23</td>
+<td align="center">47</td>
+</tr>
+<tr>
+<td align="center">SQL</td>
+<td align="center">36</td>
+</tr>
+</table>
+
+</div>
+
+---
+
 ## Featured Projects
+
+<div align="center">
 
 ### PEP Cloud DevOps
 
 A hands-on project exploring cloud computing, containerization and DevOps concepts.
 
-[View Project Repository](https://github.com/alphagon45/pep-cloud-devops)
+<a href="https://github.com/alphagon45/pep-cloud-devops">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
@@ -77,9 +201,9 @@ A hands-on project exploring cloud computing, containerization and DevOps concep
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=alphagon45&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=alphagon45&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alphagon45&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alphagon45&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -101,50 +225,24 @@ A hands-on project exploring cloud computing, containerization and DevOps concep
 - Improve Data Structures & Algorithms.
 - Build practical software development projects.
 - Explore Cloud Computing and DevOps.
-- Learn new technologies.
 - Contribute to open-source projects.
-
----
-## Competitive Programming
-
-### LeetCode
-
-<div align="center">
-
-<a href="https://leetcode.com/u/Nova_strike/">
-<img src="https://img.shields.io/badge/LeetCode-Nova__strike-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<img src="https://leetcard.jacoblin.cool/Nova_strike?theme=dark&font=Karma&ext=activity" alt="LeetCode Statistics"/>
-
-</div>
-
-### SkillRack
-
-<div align="center">
-
-<a href="http://www.skillrack.com/profile/493570/cfc92757b3ae94b4b82e06c5dea638f5ad505401">
-<img src="https://img.shields.io/badge/SkillRack-Nitheesh_D-2196F3?style=for-the-badge"/>
-</a>
-
-</div>
-
-| SkillRack Statistics | Details |
-|---|---:|
-| Profile ID | 493570 |
-| Programs Solved | 1,317 |
-| Rank | 13,866 |
-| Bronze Medals | 365 |
-| C | 776 |
-| Java | 249 |
-| Python 3 | 209 |
-| CPP23 | 47 |
-| SQL | 36 |
+- Develop innovative solutions to real-world problems.
 
 ---
 
+## Contribution Snake
 
 <div align="center">
+
+<img src="https://raw.githubusercontent.com/alphagon45/alphagon45/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### Thanks for visiting my profile!
 
 **Keep Learning. Keep Building. Keep Growing.**
 
