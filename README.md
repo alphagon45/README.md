@@ -105,6 +105,44 @@ A hands-on project exploring cloud computing, containerization and DevOps concep
 - Contribute to open-source projects.
 
 ---
+## Competitive Programming
+
+### LeetCode
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Nova_strike/">
+<img src="https://img.shields.io/badge/LeetCode-Nova__strike-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<img src="https://leetcard.jacoblin.cool/Nova_strike?theme=dark&font=Karma&ext=activity" alt="LeetCode Statistics"/>
+
+</div>
+
+### SkillRack
+
+<div align="center">
+
+<a href="http://www.skillrack.com/profile/493570/cfc92757b3ae94b4b82e06c5dea638f5ad505401">
+<img src="https://img.shields.io/badge/SkillRack-Nitheesh_D-2196F3?style=for-the-badge"/>
+</a>
+
+</div>
+
+| SkillRack Statistics | Details |
+|---|---:|
+| Profile ID | 493570 |
+| Programs Solved | 1,317 |
+| Rank | 13,866 |
+| Bronze Medals | 365 |
+| C | 776 |
+| Java | 249 |
+| Python 3 | 209 |
+| CPP23 | 47 |
+| SQL | 36 |
+
+---
+
 
 <div align="center">
 
