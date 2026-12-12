@@ -69,45 +69,53 @@
 
 ## Achievements & Recognition
 
-<table align="center">
+<div align="center">
+
+<table width="100%">
 <tr>
 <td align="center" width="50%">
 
-**Google Student Ambassador**
+### Google Student Ambassador
+
+Recognized as a Google Student Ambassador.
 
 </td>
 <td align="center" width="50%">
 
-**Google Summer of Code Contributor**
+### GSoC Contributor
+
+Google Summer of Code Contributor.
 
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
 
-**MSME Hackathon**
+### MSME Hackathon
 
-Finalist
+**Finalist**
 
 </td>
 <td align="center" width="50%">
 
-**Adobe Hackathon**
+### Adobe Hackathon
 
-Qualified
+**Qualified**
 
 </td>
 </tr>
 <tr>
 <td align="center" colspan="2">
 
-**Smart India Hackathon (SIH)**
+### Smart India Hackathon (SIH)
 
-Finalist
+**Finalist**
 
 </td>
 </tr>
 </table>
+
+</div>
 
 ---
 
