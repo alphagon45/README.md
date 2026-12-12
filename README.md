@@ -238,17 +238,6 @@ A hands-on project exploring cloud computing, containerization and DevOps concep
 
 ---
 
-## Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/alphagon45/alphagon45/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
-
-</div>
-
----
-
-<div align="center">
 
 ### Thanks for visiting my profile!
 
